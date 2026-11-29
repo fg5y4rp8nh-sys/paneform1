@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paneform — живое демо</title>
+<meta name="description" content="Живое демо проекта Paneform.">
+<meta property="og:title" content="Paneform — живое демо">
+<meta property="og:description" content="Живое демо проекта Paneform.">
+<link rel="canonical" href="https://paneform1.vercel.app/demo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paneform">
+<meta property="og:url" content="https://paneform1.vercel.app/demo.html">
+<meta property="og:image" content="https://paneform1.vercel.app/assets/img/og/og-portals.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Портал для дилеров Paneform: каталог, быстрый заказ и сводка по счёту">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Paneform — живое демо">
+<meta name="twitter:description" content="Живое демо проекта Paneform.">
+<meta name="twitter:image" content="https://paneform1.vercel.app/assets/img/og/og-portals.jpg">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#F4F3EF">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css?v=20261129y">
+<link rel="stylesheet" href="assets/css/pf.css?v=20261129y">
+</head>
+<body data-page="demo" data-bare="1" class="pv">
+<div class="pv-bar">
+  <a class="pv-back" id="dBack" href="index.html"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>Назад</a>
+  <div class="pv-t"><b id="dTitle">Живое демо</b><span id="dSub">Всё кликается: данные демонстрационные</span></div>
+  <a class="btn" id="dCta" href="index.html#contact">Хочу такой</a>
+</div>
+<iframe class="pv-frame" id="dFrame" title="Живое демо"></iframe>
+<script>{
+  const D = {
+    clarix: ['Clarix — CRM и клиентский портал', 'saas.html'],
+    portal: ['Kalderra — портал для дилеров', 'index.html'],
+    'portal-m': ['Kalderra — кабинет производителя', 'index.html'],
+    dental: ['Стоматология — дизайн Lotus Arc', 'sites.html'],
+    counsellor: ['Психолог или коуч — дизайн Claire Whitmore', 'sites.html'],
+    homes: ['Строительная компания — дизайн Fernleigh Homes', 'sites.html'],
+    tours: ['Туры и путешествия — дизайн Wayfolk', 'sites.html'],
+    store: ['Интернет-магазин — дизайн Tidewell', 'sites.html']
+  };
+  const k = D[location.hash.slice(1)] ? location.hash.slice(1) : 'clarix', [title, back] = D[k];
+  document.getElementById('dTitle').textContent = title;
+  document.getElementById('dBack').href = back;
+  document.getElementById('dCta').href = back + '#contact';
+  document.getElementById('dFrame').src = k === 'portal-m' ? 'demos/portal/index.html#/m' : 'demos/' + k + '/index.html';
+  document.title = 'Paneform — ' + title;
+  addEventListener('hashchange', () => location.reload());
+}</script>
+<script src="assets/js/config.js?v=20261129y"></script>
+<script src="assets/js/app.js?v=20261129y"></script>
+</body>
+</html>
