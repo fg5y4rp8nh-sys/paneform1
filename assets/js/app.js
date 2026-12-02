@@ -101,7 +101,7 @@ function wirePickers() {
 }
 
 /* ---------- Header & footer ---------- */
-const NAV = [['index.html', 'Онлайн-кабинеты', 'b2b', 'Кабинеты'], ['saas.html', 'Разработка SaaS', 'saas', 'SaaS'], ['sites.html', 'Сайты для компаний', 'sites', 'Сайты'], ['bots.html', 'Разработка ботов', 'bots', 'Боты']];
+const NAV = [['index.html', 'Онлайн-кабинеты', 'b2b', 'B2B'], ['saas.html', 'Разработка SaaS', 'saas', 'SaaS'], ['sites.html', 'Сайты для компаний', 'sites', 'Сайты'], ['bots.html', 'Разработка ботов', 'bots', 'Боты']];
 const SHOW_LANG = true;
 function layout() {
   document.body.insertAdjacentHTML('afterbegin', `
