@@ -20,8 +20,8 @@ const STORE = {
 const PORTAL = {
   ai: { name: 'ИИ-ассистент', m: 1990, q: 5970, y: 19900 },
   plans: {
-    start:  { name: 'Старт', dealers: 'до 25 дилеров',  m: 4900, q: 14700, y: 49000 },
-    growth: { name: 'Рост',  dealers: 'до 100 дилеров', m: 9900, q: 29700, y: 99000 }
+    start:  { name: 'Старт', dealers: 'до 25 клиентов',  m: 4900, q: 14700, y: 49000 },
+    growth: { name: 'Рост',  dealers: 'до 100 клиентов', m: 9900, q: 29700, y: 99000 }
   }
 };
 
