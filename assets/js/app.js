@@ -101,7 +101,7 @@ function wirePickers() {
 }
 
 /* ---------- Header & footer ---------- */
-const NAV = [['index.html', 'B2B-кабинеты', 'b2b', 'B2B'], ['saas.html', 'Разработка SaaS', 'saas', 'SaaS'], ['sites.html', 'Сайты для компаний', 'sites', 'Сайты'], ['bots.html', 'Разработка ботов', 'bots', 'Боты']];
+const NAV = [['index.html', 'Онлайн-кабинеты', 'b2b', 'Кабинеты'], ['saas.html', 'Разработка SaaS', 'saas', 'SaaS'], ['sites.html', 'Сайты для компаний', 'sites', 'Сайты'], ['bots.html', 'Разработка ботов', 'bots', 'Боты']];
 const SHOW_LANG = true;
 function layout() {
   document.body.insertAdjacentHTML('afterbegin', `
@@ -117,7 +117,7 @@ function layout() {
   <nav class="mtabs" aria-label="Разделы">${NAV.map(n => `<a href="${n[0]}"${PAGE === n[2] ? ' aria-current="page"' : ''}>${n[3]}</a>`).join('')}</nav></header>`);
   document.body.insertAdjacentHTML('beforeend', `
   <footer class="ftr"><div class="wrap">
-    <div><a class="brand notranslate" translate="no" href="index.html"><span class="brand-mark"><i></i><i></i></span>${STORE.name}</a><p>B2B-кабинеты, SaaS-продукты, сайты и боты для компаний. Делаем, размещаем и поддерживаем.</p></div>
+    <div><a class="brand notranslate" translate="no" href="index.html"><span class="brand-mark"><i></i><i></i></span>${STORE.name}</a><p>Онлайн-кабинеты, SaaS-продукты, сайты и боты для компаний. Делаем, размещаем и поддерживаем.</p></div>
     <div><h4>Что мы делаем</h4><ul>${NAV.map(n => `<li><a href="${n[0]}">${n[1]}</a></li>`).join('')}</ul></div>
     <div><h4>Связаться</h4><ul><li><a href="#contact">Оставить заявку</a></li>${STORE.tgUser ? `<li><a href="https://t.me/${STORE.tgUser}" target="_blank" rel="noopener">Написать в Telegram</a></li>` : ``}</ul></div>
     <div class="copy"><span>© ${STORE.name}</span></div>
