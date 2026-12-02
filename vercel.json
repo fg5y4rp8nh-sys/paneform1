@@ -30,11 +30,30 @@
         {
           "key": "Cross-Origin-Opener-Policy",
           "value": "same-origin-allow-popups"
-        },
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
         {
           "key": "Cache-Control",
           "value": "public, max-age=604800"
-        },
+        }
+      ]
+    },
+    {
+      "source": "/demos/(.*)",
+      "headers": [
         {
           "key": "X-Robots-Tag",
           "value": "noindex"
